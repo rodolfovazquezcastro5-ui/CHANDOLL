@@ -3121,18 +3121,4 @@ button:focus-visible, input:focus-visible { outline-color: #e8b784; }
     .player-footer { padding-top: 9px; }
 }
 
-@media (max-width: 390px) {
-    .player-card { padding: 12px; gap: 9px; max-height: calc(100dvh - 74px); }
-    .player-visual { min-height: 128px; }
-    .track-information { gap: 8px; }
-    .track-text h1 { font-size: 22px; }
-    .player-controls { gap: 14px; }
-    .play-button { width: 47px; height: 47px; }
-    .secondary-control { width: 33px; height: 33px; }
-}
 
-/* Movimiento tranquilo y accesibilidad */
-@media (prefers-reduced-motion: reduce) {
-    .background-video, .player-card, .player-card.is-playing .music-video { animation: none !important; }
-    .player-visual:hover .music-video, .play-button:hover, .secondary-control:hover { transform: none !important; }
-}
